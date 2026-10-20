@@ -10,22 +10,23 @@ if (typeof window !== "undefined") {
 
 export function useGSAP(
     animationFn: () => void,
-    dependencies: any[] = []
+    dependencies: any[] = [],
+    customScope?: React.RefObject<Element | null>
 ) {
-    const scope = useRef<HTMLDivElement>(null);
+    const defaultScope = useRef<HTMLDivElement>(null);
 
     useEffect(() => {
-        if (!scope.current) return;
+        const targetRef = customScope ?? defaultScope;
+        const scopeEl = targetRef.current;
 
         const ctx = gsap.context(() => {
             animationFn();
-        }, scope);
+        }, scopeEl ?? undefined);
 
         return () => {
             ctx.revert();
         };
     }, dependencies);
 
-    return scope;
+    return defaultScope;
 }
-

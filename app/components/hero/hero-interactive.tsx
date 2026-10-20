@@ -246,8 +246,9 @@ export function HeroInteractivePortrait({
 
 const STACK_LINKS = [
     { label: "Next.js", href: "/projects" },
-    { label: "TypeScript", href: "/projects" },
-    { label: "UI systems", href: "/#contact" },
+    { label: "Flutter", href: "/projects" },
+    { label: "Express", href: "/projects" },
+    { label: "Laravel", href: "/projects" },
 ] as const;
 
 export function HeroTechChips(): React.JSX.Element {

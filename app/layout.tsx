@@ -24,20 +24,20 @@ const siteUrl =
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Roman Caseres | Software Developer",
-  description: "Roman Caseres is a software developer with a passion for building web applications.",
+  title: "Gybran Nauval | Software Developer",
+  description: "Gybran Nauval is a software developer with a passion for building web applications.",
   icons: {
     icon: "/DevByRoman.png",
   },
   openGraph: {
-    title: "Roman Caseres | Software Developer",
-    description: "Roman Caseres is a software developer with a passion for building web applications.",
+    title: "Gybran Nauval | Software Developer",
+    description: "Gybran Nauval is a software developer with a passion for building web applications.",
     images: "/DevByRoman.png",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Roman Caseres | Software Developer",
-    description: "Roman Caseres is a software developer with a passion for building web applications.",
+    title: "Gybran Nauval | Software Developer",
+    description: "Gybran Nauval is a software developer with a passion for building web applications.",
     images: ["/DevByRoman.png"],
   },
 };

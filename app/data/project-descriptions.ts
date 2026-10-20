@@ -3,20 +3,20 @@
  * Kept separate from the main project list so detail routing and static generation stay predictable.
  */
 export const PROJECT_DESCRIPTIONS: Readonly<Record<string, string>> = {
-    "attendance-monitoring-system":
-        "A web-based attendance monitoring system with real-time time-in/time-out logging, admin controls, and automated attendance reporting.",
-    "outfit-haven-ecommerce-platform":
-        "A modern e-commerce platform for local fashion brands in the Philippines with dynamic storefront experiences and secure order handling.",
-    "burger-ka-samen-ordering-system":
-        "A full-stack burger ordering platform with customer cart and checkout plus an admin dashboard for products, orders, and users.",
-    "omnichannel-ecommerce-analytics-system":
-        "A full-stack omnichannel platform integrating Shopee, Lazada, TikTok Shop, and Shopify for centralized analytics and operations.",
-    "enterprise-ecommerce-crm-hris-finance-ess":
-        "A multi-module enterprise platform centralizing CRM, HRIS, Finance, and ESS with real-time communication and operational analytics.",
-    "electronic-medical-record-system":
-        "A full-stack EMR platform for digitized patient record management, consultation tracking, and usage analytics.",
-    "car-dealership-trading-loan-management":
-        "A full-stack car dealership platform with customer application landing pages and admin tools for loans, leads, and role-based operations.",
+    "dzikra":
+        "Production mobile app on Google Play Store, built to help users maintain daily worship habits with gentle routine tracking and consistency-focused UX.",
+    "raisehand":
+        "Production employee attendance app for Inovasi360 and Bigio, featuring GPS-based check-in, push notifications, and automated leave request workflows.",
+    "eztix-id":
+        "Web booking platform for browsing events, reviewing ticket details, and reserving with Firebase-backed auth.",
+    "room-space-booking":
+        "Booking system with authentication, user management, and CRUD workflows for room reservation operations.",
+    "emonesia":
+        "Emotion detection app powered by IndoBERT NLP model, analyzing social media conversations from X (Twitter) by keyword and time range with structured reporting.",
+    "trolley-petani":
+        "Lightweight e-commerce app connecting customers directly with produce from local farmers and ranchers, built with Flutter.",
+    "catering-management-system":
+        "Management system for orders, inventory, and customer relationships in catering workflow.",
 };
 
 export function getProjectDescription(slug: string): string | undefined {
